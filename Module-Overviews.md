@@ -3,6 +3,8 @@ Hello and thank you for purchasing Hot Bunny! Hot Bunny is a collection of three
 **Before proceeding, please download the example patches!**
 https://github.com/matthewfriedrichs/HotBunnyManual
 
+# What Is Hot Bunny?
+
 Now let's start with: **Example 01 What is Hot Bunny?**
 
 Hot Bunny is a very CPU efficient module that produces four uncorrelated random functions. As you can see in the patch, there are four scope modules that show the output of the functions. The four functions are as follows: sample and hold, smooth random, random gates, and random slopes. Each random function is equally weighted, and they all have a range of 0V to 10V.
@@ -20,6 +22,8 @@ So let's make it useful! The attenuator basically selects a range you want to mo
 
 * **Before moving on...**
   * Hot Bunny is random by nature. It is not meant to be synchronized or tamed by clocks. It is as random as it can get! However, the next module, March Hare, is built to be synchronized to an external clock!
+
+# What Is March Hare?
 
 Let's move on to: **Example 02 What is March Hare?**
 
@@ -45,6 +49,8 @@ Before we move on to Carrot Patch, I would like to tempt you with the knowledge 
 
 * **Take the time to experiment!**
   * Take the patch idea above and make it a reality! It is covered in example 09, but why wait for a good thing?
+
+# What Is Carrot Patch?
 
 Let's move on to: **Example 03 What is Carrot Patch?**
 
