@@ -45,3 +45,27 @@ Before we move on to Carrot Patch, I would like to tempt you with the knowledge 
 
 * **Take the time to experiment!**
   * Take the patch idea above and make it a reality! It is covered in example 09, but why wait for a good thing?
+
+Let's move on to: **Example 03 What is Carrot Patch?**
+
+Carrot Patch is the rest of the Westcoast random generator magic. It is made up of 4 very basic sections, and it is best to just cover them one at a time. After the sections are covered, try pulling the patch apart to understand how it works!
+
+The first section is the quantizer. It takes in any voltage and quantizes it to the range that is described above the output. The top output takes 2 and raises it to the power of N. N is any integer from 1 to 24. This gives the top quantizer a range of 2 steps to 16777216 steps. This is great for acting as a bit reducer. The bottom out put has considerably less range as it can only output 2 to 25 discreet voltages! This is great for acting as a non standard quatizer for musical scales. If you set N to 11, and set the range of the output from 0V to 1V, you will get a perfect octave of semitones! You can also set N to 23, and set the range of the output from 0V to 2V to get two octaves of semi tones. In most cases, a dedicated 12 tone quantizer will be faster to use. However, there are many potential applications for experemental generative music.
+
+The two jacks below the quantizer will take any input and subtract 5V. This means that a typical modulation output of 0V to 10V can become -5V to 5V.
+
+The next section over is the probability shifter. It takes in any modulation from 0V to 10V and will shift it from one end of the spectrum to the other. Watch the second scope over to see how the probability of the input is shifted over time as the probability is swept by a sine wave modulation. The blue line is the output and the purple line is the input.
+
+The two jacks below the probability shifter will take any input and subtract 5V. This means that a typical modulation output of 0V to 10V can become -5V to 5V.
+
+* **History Lesson**
+ * The module that inspired this set could not actually process external voltage in its quantized and probability shifting sets of data! They were just that, fixed sets of repeating data that could be modified. You can recreate this by using the wavetable LFO in March Hare.
+
+The next section over is a sample and hold. The clock input has two flip flops in under it. These flip flops can be used to chain modulation sources or be used to control mixers for mixing the bottom three outputs. The input for the sample and hold circuit has three shifted outputs. Every time a new clock is received, the input will propagate further down the chain. To see the propagation in action, just unplug the input lead then plug it back in after a short while.
+
+The last section has a slew. The slew can be used to smooth the output of the sample and hold. It can also be used as a low pass filter and VCA with a bit of creativity. However, it is mostly meant for smoothing out input. Try it with the random gates!
+
+Below the slew is a basic sine wave LFO. It is useful for feeding the SNH as well as the other circuits on Carrot Patch.
+
+That wraps up the basics of each module. In the next page of the wiki, we will explore basic rhythmic and musical uses for these random modules.
+
