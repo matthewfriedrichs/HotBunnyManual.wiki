@@ -12,7 +12,13 @@ Now let's learn how to read the front panel markings. The front panel is laid ou
 * **HINT**
   * The above holds true for every single module in this set. Once you learn how the flow works, you can apply it to all of the modules!
 
+With that out of the way, we can now move the knobs on the module! The big knob on Hot Bunny simply changes the rate of the random functions. This rate can be changed by the input. Turn up the attenuator on the input, and you will now see that all four random functions will speed up and slow down with the LFO.
 
+The rate knob sets an internal voltage from 0V to 10V, and that decides the random rate. We will now set the LFO to sweep the full range of the random rates. First, set the UNI/BI switch on the LFO to UNI. This sets the LFO to sweep from 0V to 10V. Now set the rate knob on Hot Bunny to 0V. Finally, set the input attenuator all the way to 1V. The LFO is now changing the rate without any outside influence. In most cases, this is not particularly useful.
 
-Now let's talk about the top two knobs and the one CV input. All patch points surrounded by light gray are inputs, and therefore the knob also surrounded by light gray affects that input. Let's put that to the test! Raise the value of the input attenuator surround by gray, and you will now see that the rate of random output now fluctuates with the LFO. If you unplug the LFO, the rate will stop fluctuating. When nothing is plugged into the intput, the top knob does nothing as 0 * x is always 0.
+So let's make it useful! The attenuator basically selects a range you want to modulate the parameter by Set it to about 9 O'clock and then right click the rate knob to set it back to its default value. You should now see that all four random functions now have subtle fluctuations every now and then. A very useful trick is to use a square wave to modulate the rate like this.
 
+* **Before moving on...**
+  * Hot Bunny is random by nature. It is not meant to be synchronized or tamed by clocks. It is as random as it can get! However, the next module, March Hare, is built to be synchronized to an external clock!
+
+Let's move on to: **Example 01 What is March Hare?**
