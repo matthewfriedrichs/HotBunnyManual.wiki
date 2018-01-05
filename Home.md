@@ -10,7 +10,7 @@ Hot Bunny is a very CPU efficient module that produces four uncorrelated random 
 Now let's learn how to read the front panel markings. The front panel is laid out in such a way that it is a self-documenting flow chart. A patch point surrounded by black is an output. A patch point surround by gray is an input. A knob surround by gray affects the input it is connected to. A knob that is connected to an output via a black line directly affect that output. A knob that is connected to an input via a gray line is directly affected by that input. This means that the top knob attenuates the input, and that result is then added to the knob beneath it.
 
 * **HINT**
-  * The equati
+  * The above holds true for every single module in this set. Once you learn how the flow works, you can apply it to all of the modules!
 
 
 
