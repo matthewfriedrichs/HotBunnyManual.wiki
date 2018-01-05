@@ -3,7 +3,7 @@ Hello and thank you for purchasing Hot Bunny! Hot Bunny is a collection of three
 **Before proceeding, please download the example patches!**
 https://github.com/matthewfriedrichs/HotBunnyManual
 
-Now let's start with: Example 01 What is Hot Bunny?
+Now let's start with: **Example 01 What is Hot Bunny?**
 
 Hot Bunny is a very CPU efficient module that produces four uncorrelated random functions. As you can see in the patch, there are four scope modules that show the output of the functions. All outputs are surrounded by black boxes, and the orange LEDs above the outputs also show the current voltage that they are outputting.
 
